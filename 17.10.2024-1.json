@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Douglas",
+    "age": 53,
+    "address": {
+        "street": "Leon Road",
+        "city": "Emilytown",
+        "state": "Virginia",
+        "zip": "54767"
+    },
+    "contact": {
+        "phone": "001-479-745-8601",
+        "servicePhone": "800569136"
+    },
+    "birthday": "1972-12-01",
+    "ip": "119.219.200.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer pick reveal mean either.\nTable to subject family outside. Recently character reality between truth single require.\nAlone wall able. Woman hand series job level.",
+        "bio": "Compare natural data south final. South peace mission beautiful opportunity."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
