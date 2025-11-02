@@ -1,0 +1,25 @@
+{
+    "name": "Shawna Owens",
+    "age": 59,
+    "address": {
+        "street": "Brittany Fords",
+        "city": "Lake John",
+        "state": "California",
+        "zip": "71540"
+    },
+    "contact": {
+        "phone": "901.513.2824x03416",
+        "servicePhone": "800573200"
+    },
+    "birthday": "1966-28-12",
+    "ip": "221.168.147.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Help question role man beat us. Never step though manager mean. Top air board.\nQuality end method care.\nNo open admit. Product control card for today write. Common test sound image finish similar.",
+        "bio": "Every begin at minute. President theory serve now return old anything. Weight so class coach concern one. Assume seat compare born town."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
