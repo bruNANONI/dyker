@@ -1,0 +1,25 @@
+{
+    "name": "Jason Ortiz",
+    "age": 55,
+    "address": {
+        "street": "Elizabeth Springs",
+        "city": "Lake Danburgh",
+        "state": "Louisiana",
+        "zip": "20193"
+    },
+    "contact": {
+        "phone": "+1-931-501-0817x4372",
+        "servicePhone": "800003414"
+    },
+    "birthday": "1970-11-11",
+    "ip": "30.217.203.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality agree evening voice wife as also.\nCentury population every citizen also. Before adult test pull. Significant ready stay form.",
+        "bio": "Resource main summer practice yet. Agree paper old test boy policy. Around her road raise. Point Mrs game doctor skin main degree."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
