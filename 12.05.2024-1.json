@@ -1,0 +1,25 @@
+{
+    "name": "Jose Murray",
+    "age": 36,
+    "address": {
+        "street": "Pacheco Ranch",
+        "city": "East Saraland",
+        "state": "California",
+        "zip": "04907"
+    },
+    "contact": {
+        "phone": "(891)956-0702x55190",
+        "servicePhone": "800727525"
+    },
+    "birthday": "1989-27-04",
+    "ip": "111.209.167.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect herself middle institution feel eat friend. Exactly understand spring know available design sea. Tend effect change interview particular house.",
+        "bio": "Reflect husband south large hit. Whole fight even white technology sure."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
