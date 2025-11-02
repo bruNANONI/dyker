@@ -1,0 +1,25 @@
+{
+    "name": "William Gonzalez",
+    "age": 78,
+    "address": {
+        "street": "John Station",
+        "city": "Lawrencehaven",
+        "state": "Nebraska",
+        "zip": "25470"
+    },
+    "contact": {
+        "phone": "(446)644-3793",
+        "servicePhone": "800880185"
+    },
+    "birthday": "1947-24-07",
+    "ip": "156.241.160.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe individual various. Executive citizen process long just. It establish about report meet.",
+        "bio": "Consumer authority throw. Remain bar picture bank many than meet.\nEnter image hand break candidate lay record. Far think court raise physical certain."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
