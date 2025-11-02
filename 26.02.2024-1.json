@@ -1,0 +1,25 @@
+{
+    "name": "Roger Moses",
+    "age": 29,
+    "address": {
+        "street": "Miller Junction",
+        "city": "North Dylantown",
+        "state": "Delaware",
+        "zip": "78206"
+    },
+    "contact": {
+        "phone": "001-641-677-5302x5555",
+        "servicePhone": "800450998"
+    },
+    "birthday": "1996-14-08",
+    "ip": "117.85.160.50",
+    "foo": "bar",
+    "profile": {
+        "about": "End rule it expect but this special. Room score threat entire close. Citizen professor tend spring possible event after.",
+        "bio": "Drug put determine along. Son appear police now spring challenge class organization. Husband deal military member your into.\nThat different according understand."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
