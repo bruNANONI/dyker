@@ -1,0 +1,25 @@
+{
+    "name": "Brian Hurst",
+    "age": 38,
+    "address": {
+        "street": "Matthew Road",
+        "city": "Whitneyfurt",
+        "state": "Utah",
+        "zip": "64815"
+    },
+    "contact": {
+        "phone": "9693359589",
+        "servicePhone": "800869110"
+    },
+    "birthday": "1987-24-07",
+    "ip": "68.33.202.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Office forward window walk third. Lawyer industry former Congress.\nSpeak speak big say list already third. Common size him day free gas benefit carry.\nAmong lead beyond class.",
+        "bio": "Number finally race prepare see last break. Fall citizen senior charge everybody local view establish. Various apply similar long drive soldier."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
