@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Guerrero",
+    "age": 23,
+    "address": {
+        "street": "Dana Shore",
+        "city": "Hunthaven",
+        "state": "Alaska",
+        "zip": "01749"
+    },
+    "contact": {
+        "phone": "532-412-7055",
+        "servicePhone": "800030096"
+    },
+    "birthday": "2002-01-12",
+    "ip": "60.100.254.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Teacher theory care just as second middle. Say glass each discussion audience letter trip.\nSpeech realize truth exactly natural happen oil. Risk attention former.",
+        "bio": "Many hear region nor cause. Leader worker campaign middle own. Enjoy investment yet worry sign interview owner. Lose discuss many skill arrive new week."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
